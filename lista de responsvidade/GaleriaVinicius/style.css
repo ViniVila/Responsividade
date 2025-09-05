@@ -1,0 +1,54 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.fotos {
+    width: 32%; /* 3 por linha com espaço entre elas */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.fotos img {
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fotos h2,
+.fotos p {
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Telas médias (entre 768px e 1024px) — 2 por fileira */
+@media (max-width: 1024px) {
+    .fotos {
+        width: 48%; /* 2 por linha com espaço entre elas */
+    }
+}
+
+/* Telas pequenas (abaixo de 768px) — 1 por fileira */
+@media (max-width: 768px) {
+    .fotos {
+        width: 100%;
+    }
+}

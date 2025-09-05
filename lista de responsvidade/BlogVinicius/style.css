@@ -1,0 +1,104 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Cabeçalho */
+header {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+header h1 {
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 0.95rem;
+  color: #ddd;
+}
+
+/* Menu */
+.menu {
+  background: #555;
+  padding: 10px;
+  text-align: center;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* Postagens */
+.post {
+  background: #fff;
+  padding: 15px;
+  margin: 20px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.post h2 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.post .date {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.post p {
+  margin-bottom: 10px;
+}
+
+/* Botão */
+.btn {
+  display: inline-block;
+  background: #333;
+  color: #fff;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 3px;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  background: #555;
+}
+
+/* Rodapé */
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,87 @@
+body{
+    background-color: #532729;
+}
+h3{
+    font-size: 30px;
+    
+}
+
+.container{
+    display: flex; /*ativa o flexbox para organizar os elementos filhos em linha*/
+flex-wrap: wrap; /*faz os itens quebrarem para a proxima linha quando nao couberem na tela*/
+justify-content: space-between;/*distribui os itens e deixa espaço igual entre eles*/
+padding: 20px; /*Espaçamento interno em todos os lados das divs (filhos)*/
+max-width: 1200px; /*define uma largura maxima do elemento*/
+margin: 0 auto; /*centraliza o container horizontalmente na tela*/
+
+}
+.fotos{
+    width: 25%; /*cada foto ocupa ate 30% largura do container (div pai)*/
+    background-color: black;
+    border: 1px solid grey;
+    padding: 20px; /*Espaçamento interno para afastar o conteudo da borda*/
+    margin-bottom: 20px;/*Espaçamento de baixo de cada polaroid para separar os itens*/
+    display: flex; /*torna o produto tambem em um container flexbox*/
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.fotos img{
+    width: 100%; /*Faz a imagem ocupar toda a largura do produto*/
+    height: auto; /*ajusta a altura porporcionalmente para nao distorcer o mozao*/
+}
+
+h1{
+    margin: 0;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fotos h2{
+      margin: 0;
+    text-align: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fotos p{
+      margin: 0;
+    text-align: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+@media(max-width:768px){
+    .container{
+    flex-direction: column;
+    width: 768px;
+    }
+    .fotos{
+        flex-direction: column;
+            text-align: center;
+    }
+}
+
+h2{
+    margin: 0;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p{
+    margin: 0;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.fotos:hover{
+     transform: scale(1.1);
+    cursor: pointer;
+    transition: 1s;
+}
+h1:hover{
+    cursor: pointer;
+    text-decoration: #daa520;
+    color: #daa520;
+    transition: 0.7s;
+
+
+}
